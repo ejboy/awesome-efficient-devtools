@@ -69,6 +69,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [H2 Database](https://www.h2database.com/html/main.html) - An embeddable Java SQL database for development, testing, and lightweight applications without requiring a separate database server.
 - [Scriptella ETL](https://github.com/scriptella/scriptella-etl) - A lightweight Java-based ETL and script execution tool for moving and transforming data without requiring a full integration platform.
+- [superbill-npi-cli](https://github.com/hanzili/superbill-npi-cli) - Zero-dependency offline Node.js CLI and ESM library for HIPAA Safe Harbor CSV de-identification (18 identifiers), CMS NPI-1/NPI-2 Luhn validation (80840 prefix), and offline CPT/POS lookup without cloud PHI uploads or external services.
 
 ## Developer Environment
 
