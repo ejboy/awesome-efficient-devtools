@@ -34,6 +34,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [Tallyhook](https://github.com/tallyhook/tallyhook-collector) - Prices the Claude Code and Codex session logs already on disk, per repository, per model, or per client being billed, so agent spend can be checked or invoiced without adding a proxy, a wrapper, or a second running process. One dependency-free Node.js file; its only network call is a GET for a public price table.
 
+- [YPipe](https://ypipe.com/) - Local-first neuro-symbolic AI platform and MCP client designed for compact on-premise models (`800M–32B` via `Ollama`, `llama.cpp`, `vLLM`), pairing deterministic multi-step MCP tool chaining (`ypipe Manifold Engine`) and an Apache-2.0 CPU INT8 ONNX extractor (`22 ms/doc`) to avoid cloud GPU/API overhead.
+
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that runs each coding-agent task in a dedicated branch/worktree with typed validation and merge boundaries, reducing context overhead and repetitive review work.
 
 ## Build & Test Efficiency
