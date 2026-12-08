@@ -37,6 +37,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [Tallyhook](https://github.com/tallyhook/tallyhook-collector) - Prices the Claude Code and Codex session logs already on disk, per repository, per model, or per client being billed, so agent spend can be checked or invoiced without adding a proxy, a wrapper, or a second running process. One dependency-free Node.js file; its only network call is a GET for a public price table.
 
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that runs each coding-agent task in a dedicated branch/worktree with typed validation and merge boundaries, reducing context overhead and repetitive review work.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - Keyless hosted documentation MCP (`https://imbawallet.com/mcp/docs`) and Ed25519 prepaid spend MCP (`https://imbawallet.com/mcp/spend`) with OpenAPI 3.0.3 for spend-capped virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ## Build & Test Efficiency
 
