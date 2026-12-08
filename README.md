@@ -47,8 +47,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 ## Efficient Application Development
 
+- [CoilBase](https://github.com/PVRLabs/coilbase) - Lightweight Java application foundation with Spring-like repository and service structure, explicit SQL on Jdbi, and constructor wiring, without a heavyweight framework runtime.
 - [Jdbi 3](https://jdbi.org/) - Lightweight Java SQL access library that reduces JDBC boilerplate while keeping SQL explicit, without requiring a full ORM.
-- [Micronaut](https://micronaut.io/) - JVM application framework using compile-time dependency injection to reduce runtime reflection, startup overhead, and memory usage.
 
 ## Fast CLI Tools
 
