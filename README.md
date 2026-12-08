@@ -34,6 +34,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Local-first screen and audio history searchable through MCP and a local API, reducing repeated reconstruction of cross-app context for AI assistants. Source-available under a commercial license.
 
+- [shipvet](https://github.com/bradley0710/shipvet) - Zero-dependency local-first CLI and read-only MCP server that audits always-on `CLAUDE.md`/`AGENTS.md`/`.cursor/rules`/`mcp.json` token bloat and monthly API cost (`shipvet budget`), plus 49 offline pre-flight security checks (7-ecosystem slopsquatting, hardcoded secrets, BiDi prompt injections, IaC flaws, and copyleft licenses) in ~15ms with zero code upload. MIT open-source core with optional commercial Pro compliance reporters.
+
 - [Tallyhook](https://github.com/tallyhook/tallyhook-collector) - Prices the Claude Code and Codex session logs already on disk, per repository, per model, or per client being billed, so agent spend can be checked or invoiced without adding a proxy, a wrapper, or a second running process. One dependency-free Node.js file; its only network call is a GET for a public price table.
 
 - [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that runs each coding-agent task in a dedicated branch/worktree with typed validation and merge boundaries, reducing context overhead and repetitive review work.
