@@ -70,6 +70,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 ## Data & Automation
 
 - [H2 Database](https://www.h2database.com/html/main.html) - An embeddable Java SQL database for development, testing, and lightweight applications without requiring a separate database server.
+- [RowSlate](https://lukaslabs.top/rowslate) - Local-first VS Code and Cursor extension for inspecting >250 MB SQLite (4 KB disk VFS, avoiding RAM spikes), Apache Parquet, Excel, CSV, and JSONL files plus primary-key Visual Git Diff without spinning up a separate JVM database client. Zero network calls in the free tier; optional Pro license.
 - [Scriptella ETL](https://github.com/scriptella/scriptella-etl) - A lightweight Java-based ETL and script execution tool for moving and transforming data without requiring a full integration platform.
 
 ## Developer Environment
