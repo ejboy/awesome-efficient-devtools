@@ -59,6 +59,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [hyperfine](https://github.com/sharkdp/hyperfine) - Benchmarks commands consistently so performance comparisons require little setup.
 - [jq](https://github.com/jqlang/jq) - Filters and transforms JSON from the command line without requiring a larger scripting workflow.
 - [relnote](https://github.com/loki-inu/relnote) - Offline stdlib Python CLI and GitHub Action that turns conventional commits into GitHub release notes with no API, config file, or dependency install — cutting release-workflow friction and network/setup overhead.
+- [RepoDoctor](https://github.com/Feynman-13/repo-doctor) - Replaces manual repo audits with one zero-dependency local CLI: 28 checks, 0-100 score, and exact fix files in seconds.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) - Searches files quickly while respecting common ignore rules, making repository navigation less wasteful.
 
 ## Lightweight Observability
