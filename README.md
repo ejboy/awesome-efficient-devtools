@@ -82,6 +82,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [mise](https://github.com/jdx/mise) - Manages development tools and environment variables in one place, reducing setup work across projects.
 - [uv](https://github.com/astral-sh/uv) - Handles Python environments and packages quickly with less setup and fewer separate tools.
 - [watchexec](https://github.com/watchexec/watchexec) - Runs commands in response to file changes, shortening feedback loops for development tasks.
+- [AutoCat Dev Tools](https://autocatsol.com/dev/) - Thirty-two single-purpose developer utilities — JWT decoder, cron parser, regex tester, UUID/SHA-256, base58, PDF merge, image compressor — each one a static HTML page that runs entirely in the tab, so a one-off decode or format needs no install, no account and no upload.
 
 ## Containers & Local Infrastructure
 
