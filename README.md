@@ -18,6 +18,8 @@ Open-source, local-first, small, composable, and single-purpose tools are prefer
 
 Tools that help developers direct, inspect, review, and improve AI-assisted development workflows, rather than primarily orchestrating autonomous agents.
 
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Apache-2.0 stdio and Streamable HTTP MCP server for cross-model coding-agent diff review across isolated CLI sessions, cutting manual copy-paste and keeping each model's prompt prefix cache intact.
+
 - [AI Badger](https://github.com/PVRLabs/aibadger) - A local-first tool for extracting focused repository context for ChatGPT, Claude, Gemini, Grok, and other AI assistants without requiring provider API integration.
 
 - [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Statically maps the routes of a Next.js, React Router, TanStack Router, Expo Router, SwiftUI, Flutter or Jetpack Compose app into a Mermaid user-flow graph and flags dead-end screens, missing loading or error states and unguarded auth routes, so AI-generated screens can be reviewed without clicking through every page. Runs locally with zero network calls; free, source-available under PolyForm Shield.
