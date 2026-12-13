@@ -22,6 +22,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Statically maps the routes of a Next.js, React Router, TanStack Router, Expo Router, SwiftUI, Flutter or Jetpack Compose app into a Mermaid user-flow graph and flags dead-end screens, missing loading or error states and unguarded auth routes, so AI-generated screens can be reviewed without clicking through every page. Runs locally with zero network calls; free, source-available under PolyForm Shield.
 
+- [gripui](https://gripui.com/go/gh-efficient-devtools?to=pricing) - Local CLI and stdio MCP server that drives local Chrome (CDP) or Firefox (WebDriver BiDi) through compact text state and numbered action refs instead of full-page screenshots or selector scripts, with mid-run human handoff for logins, 2FA, and CAPTCHAs. Closed-source commercial license ($79/yr Solo Dev, $499/yr Pro Runner; no free tier).
+
 - [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)† - Hosted persistent memory for AI agents over MCP, with shared rooms and recall re-ranked by feedback on whether a memory helped or misled, reducing context re-explained in each new session. MIT-licensed MCP server for a proprietary hosted engine.
 
 - [MulmoTerminal](https://github.com/receptron/mulmoterminal) - Browser grid for parallel coding-agent sessions with real PTYs, status indicators, tmux persistence, and git-worktree isolation, reducing attention switching and missed agent prompts.
