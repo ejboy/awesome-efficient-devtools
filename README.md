@@ -60,6 +60,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [fzf](https://github.com/junegunn/fzf) - Adds fast fuzzy selection to shell workflows, reducing repetitive typing and lookup work.
 - [hyperfine](https://github.com/sharkdp/hyperfine) - Benchmarks commands consistently so performance comparisons require little setup.
 - [jq](https://github.com/jqlang/jq) - Filters and transforms JSON from the command line without requiring a larger scripting workflow.
+- [quorumproof-verify](https://github.com/Quorum-Proof/quorumproof-verify) - Offline Python stdlib CLI with zero runtime dependencies for verifying SHA-256 and Ed25519 release evidence bundles and CSV decimal rounding parity without external services or setup overhead.
 - [relnote](https://github.com/loki-inu/relnote) - Offline stdlib Python CLI and GitHub Action that turns conventional commits into GitHub release notes with no API, config file, or dependency install — cutting release-workflow friction and network/setup overhead.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) - Searches files quickly while respecting common ignore rules, making repository navigation less wasteful.
 
