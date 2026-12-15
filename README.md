@@ -70,6 +70,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [jenv](https://github.com/jenv/jenv) - Switches between Java versions per project, reducing manual environment setup and configuration drift.
 - [just](https://github.com/casey/just) - Provides a small, readable command runner that turns repeated project tasks into easy-to-discover recipes.
 - [mise](https://github.com/jdx/mise) - Manages development tools and environment variables in one place, reducing setup work across projects.
+- [tmux](https://github.com/tmux/tmux) - Lightweight terminal multiplexer that preserves sessions across disconnects and organizes multiple shell workflows without requiring a graphical environment.
 - [uv](https://github.com/astral-sh/uv) - Handles Python environments and packages quickly with less setup and fewer separate tools.
 - [watchexec](https://github.com/watchexec/watchexec) - Runs commands in response to file changes, shortening feedback loops for development tasks.
 
