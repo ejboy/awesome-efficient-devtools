@@ -22,21 +22,11 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Statically maps the routes of a Next.js, React Router, TanStack Router, Expo Router, SwiftUI, Flutter or Jetpack Compose app into a Mermaid user-flow graph and flags dead-end screens, missing loading or error states and unguarded auth routes, so AI-generated screens can be reviewed without clicking through every page. Runs locally with zero network calls; free, source-available under PolyForm Shield.
 
-- [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)† - Hosted persistent memory for AI agents over MCP, with shared rooms and recall re-ranked by feedback on whether a memory helped or misled, reducing context re-explained in each new session. MIT-licensed MCP server for a proprietary hosted engine.
-
 - [MulmoTerminal](https://github.com/receptron/mulmoterminal) - Browser grid for parallel coding-agent sessions with real PTYs, status indicators, tmux persistence, and git-worktree isolation, reducing attention switching and missed agent prompts.
-
-- [OrcaPromptVault](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - Versioned archive of system prompts and tool schemas captured from AI agent harnesses, making their fixed context overhead inspectable and comparable.
 
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run below the harness — model traffic, shell exit codes, per-turn file changes and MCP calls on one timeline — then replays it offline with the network off, or forks it from a checkpoint onto a different model.
 
-- [Orkas](https://github.com/Orkas-AI/Orkas)† - Open-source, local-first desktop AI workforce whose Commander coordinates coding agents through one chat, reducing manual handoffs between agent sessions.
-
-- [Screenpipe](https://github.com/screenpipe/screenpipe) - Local-first screen and audio history searchable through MCP and a local API, reducing repeated reconstruction of cross-app context for AI assistants. Source-available under a commercial license.
-
 - [Tallyhook](https://github.com/tallyhook/tallyhook-collector) - Prices the Claude Code and Codex session logs already on disk, per repository, per model, or per client being billed, so agent spend can be checked or invoiced without adding a proxy, a wrapper, or a second running process. One dependency-free Node.js file; its only network call is a GET for a public price table.
-
-- [YYLO](https://github.com/yylo-dev/yylo) - Command-line orchestrator that runs each coding-agent task in a dedicated branch/worktree with typed validation and merge boundaries, reducing context overhead and repetitive review work.
 
 ## Build & Test Efficiency
 
@@ -95,8 +85,6 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - Lightweight native macOS utility that restores saved window positions after reconnecting external displays, including desktop Spaces on macOS 26+, reducing repetitive window rearrangement.
 - [LeanBar](https://github.com/PVRLabs/leanbar) - Lightweight native macOS menu-bar host for local scripts, refreshing on demand by default to keep idle work and memory use low.
 - [Scroll Reverser](https://github.com/pilotmoon/Scroll-Reverser) - Open-source macOS utility that lets users configure mouse and trackpad scrolling directions independently, eliminating repeated system-setting changes.
-
-† **Legacy inclusions:** Some AI-related projects were added before this list adopted its narrower focus on human-centered AI-assisted development. These entries are retained for historical continuity, although their primary focus does not strictly match the current category scope. New submissions follow the updated [contribution criteria](CONTRIBUTING.md).
 
 ## Related
 
