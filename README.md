@@ -60,6 +60,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [fzf](https://github.com/junegunn/fzf) - Adds fast fuzzy selection to shell workflows, reducing repetitive typing and lookup work.
 - [hyperfine](https://github.com/sharkdp/hyperfine) - Benchmarks commands consistently so performance comparisons require little setup.
 - [jq](https://github.com/jqlang/jq) - Filters and transforms JSON from the command line without requiring a larger scripting workflow.
+- [open-backlink-kit](https://github.com/Alexanderhe1212/open-backlink-kit) - Zero-dependency Node.js CLI for 13-point zero-JS SEO/GEO auditing, SHA-256 page drift detection, and local stdio MCP inspection with no headless browser, database, or external runtime dependencies.
 - [relnote](https://github.com/loki-inu/relnote) - Offline stdlib Python CLI and GitHub Action that turns conventional commits into GitHub release notes with no API, config file, or dependency install — cutting release-workflow friction and network/setup overhead.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) - Searches files quickly while respecting common ignore rules, making repository navigation less wasteful.
 
