@@ -76,6 +76,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 ## Containers & Local Infrastructure
 
 - [Colima](https://github.com/abiosoft/colima) - A lightweight container runtime for macOS and Linux that supports Docker and Kubernetes-style workflows without requiring a full desktop container platform.
+- [Lima](https://github.com/lima-vm/lima) - Runs local Linux virtual machines with automatic file sharing and port forwarding, reducing setup overhead for isolated development, testing, and container workloads.
 
 ## System & Desktop Utilities
 
