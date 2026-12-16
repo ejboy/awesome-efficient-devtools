@@ -33,6 +33,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [actionlint](https://github.com/rhysd/actionlint) - Validates GitHub Actions workflows locally, catching syntax, expression, and configuration errors before consuming remote CI time.
 - [Agent QA](https://github.com/vostride/agent-qa) - Reuses execution memory and cached action plans across natural-language web and mobile tests, reducing repeated planning and UI-test maintenance.
 - [cargo-nextest](https://github.com/nextest-rs/nextest) - Runs Rust tests efficiently with fast execution and clear, useful results.
+- [eaa-wcag-action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency Node.js CLI and GitHub Action that audits built HTML or URLs for WCAG 2.2 AA, EU EAA, and Consent Mode v2 regressions in milliseconds with SARIF and PR-comment output.
 - [mvn-lite](https://github.com/ejboy/agent-scripts#mvn-lite) - Reduces noisy Maven output to compact success or failure output while preserving useful diagnostics.
 - [npm-lite](https://github.com/ejboy/agent-scripts#npm-lite) - A lightweight npm-output wrapper that reduces unnecessary command output for human and agent workflows.
 - [Oh My Android](https://github.com/ateymoori/oh-my-android) - Native macOS utility that simplifies Android testing with one-click ADB controls, layout inspection, and accessibility checks.
