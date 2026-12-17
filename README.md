@@ -63,6 +63,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [H2 Database](https://www.h2database.com/html/main.html) - An embeddable Java SQL database for development, testing, and lightweight applications without requiring a separate database server.
 - [Scriptella ETL](https://github.com/scriptella/scriptella-etl) - A lightweight Java-based ETL and script execution tool for moving and transforming data without requiring a full integration platform.
+- [ztxexp](https://github.com/ztxtech/ztxexp) - Runs Python experiment grids locally, records each configuration's status and metrics on disk, and reruns only configurations without a successful run.
 
 ## Developer Environment
 
