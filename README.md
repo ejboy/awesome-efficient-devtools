@@ -86,6 +86,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [GrandPerspective](https://grandperspectiv.sourceforge.net/) - An open-source macOS disk-usage analyzer that uses treemap visualization to make large files easy to find.
 - [LayoutKeeper](https://github.com/tumingke0/LayoutKeeper) - Lightweight native macOS utility that restores saved window positions after reconnecting external displays, including desktop Spaces on macOS 26+, reducing repetitive window rearrangement.
 - [LeanBar](https://github.com/PVRLabs/leanbar) - Lightweight native macOS menu-bar host for local scripts, refreshing on demand by default to keep idle work and memory use low.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Scroll Reverser](https://github.com/pilotmoon/Scroll-Reverser) - Open-source macOS utility that lets users configure mouse and trackpad scrolling directions independently, eliminating repeated system-setting changes.
 
 ## Related
