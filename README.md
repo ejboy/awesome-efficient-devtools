@@ -73,6 +73,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [tmux](https://github.com/tmux/tmux) - Lightweight terminal multiplexer that preserves sessions across disconnects and organizes multiple shell workflows without requiring a graphical environment.
 - [uv](https://github.com/astral-sh/uv) - Handles Python environments and packages quickly with less setup and fewer separate tools.
 - [watchexec](https://github.com/watchexec/watchexec) - Runs commands in response to file changes, shortening feedback loops for development tasks.
+- [JSONFormatter.dev](https://jsonformatter.dev/) - Fast browser-based JSON formatter, validator, and minifier with zero setup.
 
 ## Containers & Local Infrastructure
 
