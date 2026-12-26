@@ -52,6 +52,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [jq](https://github.com/jqlang/jq) - Filters and transforms JSON from the command line without requiring a larger scripting workflow.
 - [relnote](https://github.com/loki-inu/relnote) - Offline stdlib Python CLI and GitHub Action that turns conventional commits into GitHub release notes with no API, config file, or dependency install — cutting release-workflow friction and network/setup overhead.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) - Searches files quickly while respecting common ignore rules, making repository navigation less wasteful.
+- [xrechnung-cli](https://github.com/Liebreich-Software/xrechnung-cli) - Zero-dependency Node.js CLI (also via Homebrew tap `Liebreich-Software/tap/xrechnung-cli`) that validates German XRechnung 3.0.2 (UBL/CII), ZUGFeRD 2.3 PDFs, and EN 16931 rules locally with BigInt cent arithmetic and SARIF/JUnit output — no JVM, container, or network upload needed.
 
 ## Lightweight Observability
 
