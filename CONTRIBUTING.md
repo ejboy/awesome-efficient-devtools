@@ -30,6 +30,7 @@ Non-AI categories have no minimum project age. A new project can qualify when it
 
 ## AI-Assisted Development
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 This category focuses on tools that make **human software developers more efficient when working with AI assistants**. It is not a general directory of AI agents, autonomous agent platforms, or AI infrastructure.
 
 Because of the volume and rapid churn of AI projects, additional criteria apply to new submissions in this category.
