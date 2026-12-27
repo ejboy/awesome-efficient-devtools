@@ -22,6 +22,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Statically maps the routes of a Next.js, React Router, TanStack Router, Expo Router, SwiftUI, Flutter or Jetpack Compose app into a Mermaid user-flow graph and flags dead-end screens, missing loading or error states and unguarded auth routes, so AI-generated screens can be reviewed without clicking through every page. Runs locally with zero network calls; free, source-available under PolyForm Shield.
 
+- [mcp-diet](https://github.com/emirflux/mcp-diet) - Zero-dependency Node.js 18+ CLI that profiles token overhead in MCP tool schemas (`tools/list` JSON) and deterministically trims verbose descriptions while keeping `name`, `type`, `enum`, `required`, and `properties` intact. Runs locally with zero network calls; MIT licensed.
+
 - [MulmoTerminal](https://github.com/receptron/mulmoterminal) - Browser grid for parallel coding-agent sessions with real PTYs, status indicators, tmux persistence, and git-worktree isolation, reducing attention switching and missed agent prompts.
 
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run below the harness — model traffic, shell exit codes, per-turn file changes and MCP calls on one timeline — then replays it offline with the network off, or forks it from a checkpoint onto a different model.
