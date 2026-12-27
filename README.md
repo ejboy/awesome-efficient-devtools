@@ -20,6 +20,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [AI Badger](https://github.com/PVRLabs/aibadger) - A local-first tool for extracting focused repository context for ChatGPT, Claude, Gemini, Grok, and other AI assistants without requiring provider API integration.
 
+- [Alook Session Viewer & Redactor](https://alook.ai/tools/claude-code-session-viewer) - Free, browser-local viewer and secret redactor for Claude Code and Codex CLI `.jsonl` transcripts: parses tool calls and token estimates via `File.text()` with zero network upload, masks 14 secret patterns plus emails and local paths, and exports PR-ready Markdown or HTML.
+
 - [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Statically maps the routes of a Next.js, React Router, TanStack Router, Expo Router, SwiftUI, Flutter or Jetpack Compose app into a Mermaid user-flow graph and flags dead-end screens, missing loading or error states and unguarded auth routes, so AI-generated screens can be reviewed without clicking through every page. Runs locally with zero network calls; free, source-available under PolyForm Shield.
 
 - [MulmoTerminal](https://github.com/receptron/mulmoterminal) - Browser grid for parallel coding-agent sessions with real PTYs, status indicators, tmux persistence, and git-worktree isolation, reducing attention switching and missed agent prompts.
