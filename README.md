@@ -80,6 +80,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [Colima](https://github.com/abiosoft/colima) - A lightweight container runtime for macOS and Linux that supports Docker and Kubernetes-style workflows without requiring a full desktop container platform.
 - [Lima](https://github.com/lima-vm/lima) - Runs local Linux virtual machines with automatic file sharing and port forwarding, reducing setup overhead for isolated development, testing, and container workloads.
+- [MOTSELL Compose Check](https://github.com/motsell/compose-check) - Offline Docker Compose migration checklist and normalized JSON comparison CLI that catches volume prefix, bind-mount, and port drift before moving hosts with no network calls or telemetry.
 
 ## System & Desktop Utilities
 
