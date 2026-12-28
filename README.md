@@ -33,6 +33,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 - [actionlint](https://github.com/rhysd/actionlint) - Validates GitHub Actions workflows locally, catching syntax, expression, and configuration errors before consuming remote CI time.
 - [Agent QA](https://github.com/vostride/agent-qa) - Reuses execution memory and cached action plans across natural-language web and mobile tests, reducing repeated planning and UI-test maintenance.
 - [cargo-nextest](https://github.com/nextest-rs/nextest) - Runs Rust tests efficiently with fast execution and clear, useful results.
+- [i18n-qa-mcp](https://github.com/R7lab/i18n-qa-mcp) - Zero-dependency, offline Python stdlib localization QA tool and MCP server that validates ICU/printf/Mustache placeholders, RTL bidi controls, text-expansion risks, and pseudo-locales across JSON, ARB, `.strings`, `strings.xml`, and `.po` with no network calls or runtime installs.
 - [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) - Zero-dependency Go CLI and Agent Skill that replaces ad-hoc Jenkins polling and raw console dumps with state-change-only build tracking and bounded failure diagnostics.
 - [mvn-lite](https://github.com/ejboy/agent-scripts#mvn-lite) - Reduces noisy Maven output to compact success or failure output while preserving useful diagnostics.
 - [npm-lite](https://github.com/ejboy/agent-scripts#npm-lite) - A lightweight npm-output wrapper that reduces unnecessary command output for human and agent workflows.
