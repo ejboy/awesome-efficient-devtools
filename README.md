@@ -28,6 +28,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [Tallyhook](https://github.com/tallyhook/tallyhook-collector) - Prices the Claude Code and Codex session logs already on disk, per repository, per model, or per client being billed, so agent spend can be checked or invoiced without adding a proxy, a wrapper, or a second running process. One dependency-free Node.js file; its only network call is a GET for a public price table.
 
+- [skillmd-lint](https://github.com/Mine-FNL/skillmd-lint) - Validates SKILL.md agent-skill files entirely offline — 34 rules over frontmatter, trigger phrases and spec compliance, plus JSON Schema frontmatter validation — with no model calls, no API key and a single PyYAML dependency, so checking a skill costs no tokens, no network and no separate process.
+
 ## Build & Test Efficiency
 
 - [actionlint](https://github.com/rhysd/actionlint) - Validates GitHub Actions workflows locally, catching syntax, expression, and configuration errors before consuming remote CI time.
