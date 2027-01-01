@@ -49,6 +49,7 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [fd](https://github.com/sharkdp/fd) - Finds files with a fast, simple interface and sensible defaults that reduce command-line friction.
 - [fzf](https://github.com/junegunn/fzf) - Adds fast fuzzy selection to shell workflows, reducing repetitive typing and lookup work.
+- [gmc-misrepresentation-preflight](https://github.com/kkhomej33-netizen/gmc-misrepresentation-preflight) - Zero-dependency stdlib Python CLI and GitHub Action that audits storefront pages for Google Merchant Center policy, structured-data, and broken-link regressions via bounded HTTP streaming instead of headless browsers.
 - [hyperfine](https://github.com/sharkdp/hyperfine) - Benchmarks commands consistently so performance comparisons require little setup.
 - [jq](https://github.com/jqlang/jq) - Filters and transforms JSON from the command line without requiring a larger scripting workflow.
 - [relnote](https://github.com/loki-inu/relnote) - Offline stdlib Python CLI and GitHub Action that turns conventional commits into GitHub release notes with no API, config file, or dependency install — cutting release-workflow friction and network/setup overhead.
