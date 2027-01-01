@@ -20,6 +20,8 @@ Tools that help developers direct, inspect, review, and improve AI-assisted deve
 
 - [AI Badger](https://github.com/PVRLabs/aibadger) - A local-first tool for extracting focused repository context for ChatGPT, Claude, Gemini, Grok, and other AI assistants without requiring provider API integration.
 
+- [BigSister](https://github.com/yungSNAT/BigSister) - Offline Rust CLI that scans local transcripts from Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, pi, Hermes Agent and other coding agents (plus OTLP/JSON GenAI traces) to surface wasted tokens, reread files, repeated commands, hidden test failures and sub-TTL prompt-cache busts. Single binary, zero daemon overhead and no network calls unless updating prices; Apache-2.0.
+
 - [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Statically maps the routes of a Next.js, React Router, TanStack Router, Expo Router, SwiftUI, Flutter or Jetpack Compose app into a Mermaid user-flow graph and flags dead-end screens, missing loading or error states and unguarded auth routes, so AI-generated screens can be reviewed without clicking through every page. Runs locally with zero network calls; free, source-available under PolyForm Shield.
 
 - [MulmoTerminal](https://github.com/receptron/mulmoterminal) - Browser grid for parallel coding-agent sessions with real PTYs, status indicators, tmux persistence, and git-worktree isolation, reducing attention switching and missed agent prompts.
